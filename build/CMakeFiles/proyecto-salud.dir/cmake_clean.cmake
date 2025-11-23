@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/proyecto-salud.dir/src/AddRecordDialog.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/CSVExporter.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/ChartWindow.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/DatabaseManager.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/HealthAnalyzer.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/HealthRecord.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/LoginWindow.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/MainWindow.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/User.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/main.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_AddRecordDialog.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_CSVExporter.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_ChartWindow.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_DatabaseManager.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_HealthAnalyzer.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_HealthRecord.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_LoginWindow.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_MainWindow.cpp.o"
+  "CMakeFiles/proyecto-salud.dir/src/moc_User.cpp.o"
+  "proyecto-salud"
+  "proyecto-salud.pdb"
+  "src/moc_AddRecordDialog.cpp"
+  "src/moc_CSVExporter.cpp"
+  "src/moc_ChartWindow.cpp"
+  "src/moc_DatabaseManager.cpp"
+  "src/moc_HealthAnalyzer.cpp"
+  "src/moc_HealthRecord.cpp"
+  "src/moc_LoginWindow.cpp"
+  "src/moc_MainWindow.cpp"
+  "src/moc_User.cpp"
+  "ui_addrecord.h"
+  "ui_login.h"
+  "ui_mainwindow.h"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/proyecto-salud.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

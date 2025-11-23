@@ -1,0 +1,13 @@
+# Hashes of file build rules.
+3cada89856e5fe5055dd90308e2ac664 src/moc_AddRecordDialog.cpp
+76e7a522e9ba0d42266a105c31d922a0 src/moc_CSVExporter.cpp
+acfcc6aa10eb5b298690f601b93ac260 src/moc_ChartWindow.cpp
+faefd1260e6376c5d0a941e5802a1dc5 src/moc_DatabaseManager.cpp
+fa490731222f5c4920585c140b730019 src/moc_HealthAnalyzer.cpp
+01c10a35631c620b288111cbcfb92b96 src/moc_HealthRecord.cpp
+df99fd81abe0d4323b49a9f13bd9fcc1 src/moc_LoginWindow.cpp
+85f7d2cfdd8db0ad9e9a8b3dd01dec82 src/moc_MainWindow.cpp
+d5d1971a0c2c8be1bf05827b4a8ad59b src/moc_User.cpp
+5ec0eed1b76108a93d3e64072d8fea0d ui_addrecord.h
+24157ae4838618cd66d901374f4ed892 ui_login.h
+3a5819b904cf2114767780eeb33a416a ui_mainwindow.h
